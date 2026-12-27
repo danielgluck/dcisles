@@ -3,20 +3,28 @@ layout: content
 title: About
 permalink: /about/
 ---
-Hi, I'm Johnny and I live in the Shire. Thanks for visiting my site.
+This is the new website for the DC Isles Meetup.
 
-I program and write about software development when I have the time. More information can be found through <a href="https://www.linkedin.com/" data-network="LinkedIn" data-proofer-ignore>LinkedIn.</a>
+Take a look around for our future meetups, their locations, and where to find us other places online.
 
 ----
 
 ## The Website
-This site was made on an [Apple MBP](https://www.apple.com/) powered by [Jekyll](https://jekyllrb.com) on [Github Pages](https://pages.github.com).
-I'd love to hear your feedback on this site and my work.
+This site was made by a person, using a GitHub template - [Jekyll](https://jekyllrb.com) on [Github Pages](https://pages.github.com).
+Let me know if you think this sucks!
 
 ----
 
-## Etcetera
+## About the DC Isles Meetup
+The DC Isles Meetup as a group isn't important, we're just a bunch of former Long Islanders who wanted to watch some games together. The people who make up the meetup are the important part! We all originally from Nassau, Suffolk, the City, Jersey, or Connecticut in some shape or form, but we're now in DC, Maryland, or Virginia; the DMV.
 
-- [Instagram](https://www.instagram.com/) for 📸
-- [Facebook](https://www.facebook.com/) for 🕺
+There are dozens of Isles Meetup groups around the world, including Charlotte, San Diego, the UK, Brazil, and even further (potentially one in Tasmania, Australia?) and while Charlotte claims to be firs, you should stop by one of our meetups and ask Marc about that...
+
+----
+
+## Links
+
+- [Bluesky] (https://bsky.app/profile/dcisles.bsky.social)
+- [Instagram] (https://www.instagram.com/islesmeetup_dmv/)
+- [Facebook] (https://www.facebook.com/groups/DMVIslanders/)
 
