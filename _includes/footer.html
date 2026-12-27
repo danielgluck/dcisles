@@ -1,4 +1,19 @@
-<footer class="c-page__footer">
-  <p>&copy; {{ site.author }} {{ 'now' | date: '%Y' }}</p>
-  <p>{% if site.twitter_username %}<a href="https://twitter.com/{{ site.twitter_username }}">Twitter</a>{% if site.github_username %}<span class="u-separate"></span>{% endif %}{% endif %}{% if site.github_username %}<a href="https://github.com/{{ site.github_username }}">Github</a>{% endif %}</p>
-</footer>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2775.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {text-decoration: underline ; font-kerning: none; color: #0000e9; -webkit-text-stroke: 0px #0000e9}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">© {{ site.author }} {{ 'now' | date: '%Y' }}</span></p>
+<p class="p1"><span class="s1">{% if site.bluesky_username %}<a href="https://twitter.com/%7B%7B%20site.twitter_username%20%7D%7D"><span class="s2">Twitter</span></a>{% if site.github_username %}{% endif %}{% endif %}{% if site.github_username %}<a href="https://github.com/%7B%7B%20site.github_username%20%7D%7D"><span class="s2">Github</span></a>{% endif %}</span></p>
+</body>
+</html>
