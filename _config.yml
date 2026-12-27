@@ -1,18 +1,18 @@
 # Site settings
-title: "Paper Jekyll Theme"
-description: > 
-  Write a description of your website here.
+title: "DC Isles Meetups"
+description: >
+  Welcome to all Islanders Fans in DC, MD, VA, and beyond!
 
-author: Johnny Appleseed
-email: johnny@appleseed.com
-twitter_username: _HairForceOne
-github_username: mkchoi212
+author: "DC Isles Meetups"
+email: ""
+bluesky_username: @dcisles.bsky.social
+github_username: "danielgluck"
 
-baseurl: "/paper-jekyll-theme" # the subpath of your site, e.g. /blog
-url: "https://deadbeef.me" # the base hostname & protocol for your site
+baseurl: ""
+url: "https://dcisles.com"
 
-google_analytics_id: UA-1111111111-1
-disqus_id:
+google_analytics_id: ""
+disqus_id: ""
 
 # Build settings
 include: [_pages]
@@ -20,7 +20,6 @@ markdown: kramdown
 permalink: /:year/:month/:title.html
 
 sass:
-    style: compressed
+  style: compressed
 
 exclude: [vendor]
-
