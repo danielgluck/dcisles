@@ -10,8 +10,9 @@ Take a look around for our future meetups, their locations, and where to find us
 ----
 
 ## The Website
-This site was made by a person, using a GitHub template - [Jekyll](https://jekyllrb.com) on [Github Pages](https://pages.github.com).
-Let me know if you think this sucks!
+This site was made by a person (Dan), using a GitHub template [Paper](https://deadbeef.me/paper-jekyll-theme/), which is a [Jekyll](https://jekyllrb.com) theme on [Github Pages](https://pages.github.com).
+
+Let me know if you think the website sucks!
 
 ----
 
@@ -24,7 +25,7 @@ There are dozens of Isles Meetup groups around the world, including Charlotte, S
 
 ## Links
 
-- [Bluesky] (https://bsky.app/profile/dcisles.bsky.social)
-- [Instagram] (https://www.instagram.com/islesmeetup_dmv/)
-- [Facebook] (https://www.facebook.com/groups/DMVIslanders/)
+- [Bluesky](https://bsky.app/profile/dcisles.bsky.social)
+- [Instagram](https://www.instagram.com/islesmeetup_dmv/)
+- [Facebook](https://www.facebook.com/groups/DMVIslanders/)
 
