@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-<div style="line-height: 1.75; max-width: 42rem;">
+<div style="font-size: 3rem line-height: 1.75; max-width: 42rem;">
 
 # DC Isles Meetups
 
