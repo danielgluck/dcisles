@@ -3,22 +3,25 @@ layout: default
 title: Home
 ---
 
+<div style="line-height: 1.75; max-width: 42rem;">
+
 # DC Isles Meetups
 
+<p style="margin-bottom: 1.75rem;">Welcome to all Islanders fans in DC, MD, VA, and beyond!</p>
 
-Welcome to all Islanders fans in DC, MD, VA, and beyond!
+<h3 style="margin-top: 2rem; margin-bottom: 0.75rem;">Explore</h3>
+<ul style="line-height: 2; margin-bottom: 2rem;">
+  <li><a href="/meetups/">Upcoming Meetups</a></li>
+  <li><a href="/location/">Watch Party Location (Irish Channel)</a></li>
+  <li><a href="/about/">About the Group</a></li>
+  <li><a href="/contact/">Contact Us</a></li>
+</ul>
 
+<h3 style="margin-top: 2rem; margin-bottom: 0.75rem;">Connect</h3>
+<ul style="line-height: 2; margin-bottom: 2.5rem;">
+  <li><a href="https://bsky.app/profile/dcisles.bsky.social">Follow us on Bluesky</a></li>
+  <li><a href="https://www.instagram.com/islesmeetup_dmv/">Or Instagram</a></li>
+  <li><a href="https://www.facebook.com/groups/DMVIslanders/">Facebook, even!</a></li>
+</ul>
 
-
-
-### Explore
-* [Upcoming Meetups](/meetups/)
-* [Watch Party Location (Irish Channel)](/location/)
-* [About the Group](/about/)
-* [Contact Us](/contact/)
-
-
-### Connect
-* [Follow us on Bluesky](https://bsky.app/profile/dcisles.bsky.social)
-* [Or Instagram](https://www.instagram.com/islesmeetup_dmv/)
-* [Facebook, even!](https://www.facebook.com/groups/DMVIslanders/)
+</div>
