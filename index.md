@@ -3,9 +3,9 @@ layout: default
 title: Home
 ---
 
-<div style="font-size: 3rem line-height: 1.75; max-width: 42rem;">
+<div style="font-size: 1.2rem; line-height: 1.75; max-width: 42rem;">
 
-# DC Isles Meetups
+<h1 style="font-size: 2.25rem; line-height: 1.2; margin-bottom: 1rem;">DC Isles Meetups</h1>
 
 <p style="margin-bottom: 1.75rem;">Welcome to all Islanders fans in DC, MD, VA, and beyond!</p>
 
