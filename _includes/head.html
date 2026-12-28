@@ -5,4 +5,9 @@
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
   <link rel="stylesheet" href="{{ "/css/main.css" | relative_url }}">
+  <style>
+  p {
+    margin-bottom: 1.5rem;
+  }
+</style>
 </head>
