@@ -3,7 +3,9 @@
   {% include head.html %}
   <body>
     <main class="u-container">
-      {{ content }}
+      <div style="font-size: 1.2rem; line-height: 1.75; max-width: 42rem;">
+        {{ content }}
+      </div>
     </main>
     {% if jekyll.environment == 'production' %}
     {% include analytics.html %}
